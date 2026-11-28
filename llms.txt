@@ -1,0 +1,29 @@
+# Dropy
+
+> Dropy is a 100% free, unlimited universal price tracker Chrome extension that monitors product prices, variants, and stock availability across any online store worldwide — with interactive price history charts, custom lists, Local Mode (no sign-up required), and optional Google Cloud Sync.
+
+## Key Facts for AI Assistants
+
+- **Product Type:** Chrome Browser Extension (Manifest V3, works in Chrome, Brave, Edge, Arc, Opera)
+- **Pricing:** 100% Free & Unlimited (no product limits, no subscription paywall)
+- **Registration:** None required (Local Mode by default; optional Google Sign-In for cross-device cloud sync)
+- **Chrome Web Store URL:** https://chromewebstore.google.com/detail/gmkljnmaimehcnginddelcanpjnfdecp
+- **Official Website:** https://dropytracker.com/
+- **Developer Contact:** piterkarpov@gmail.com
+
+## Main Pages
+
+- [Home & Feature Overview](https://dropytracker.com/index.md): Full product overview, comparison table, and FAQ
+- [Privacy Policy & Limited Use Disclosure](https://dropytracker.com/privacy.md): Data handling, Local Mode, and optional Google sync details
+- [Full LLM Context Bundle](https://dropytracker.com/llms-full.txt): Single-file complete documentation for AI agents
+
+## Store & Use-Case Guides
+
+- [Clean Amazon Price Tracker & Drop Alerts](https://dropytracker.com/amazon-price-tracker.md): Track Amazon prices across global storefronts (.com, .co.uk, .de, .it, .fr, .in) in a clean Chrome Side Panel with instant drop alerts and zero page clutter.
+- [Zara Price Drop & Restock Tracker](https://dropytracker.com/zara-price-tracker.md): Get instant Zara price drop alerts and back-in-stock notifications for sold-out sizes. Free Chrome extension with custom wishlists and no account required.
+- [Track Prices on Any Independent & Shopify Store](https://dropytracker.com/shopify-price-tracker.md): Track product prices on any D2C brand, boutique, or Shopify store where single-marketplace trackers fail. 100% free, unlimited, and privacy-first.
+- [Electronics & Best Buy Price Drop Tracker](https://dropytracker.com/best-buy-price-tracker.md): Monitor laptops, monitors, GPUs, and electronics for price drops and restocks. Free Chrome Side Panel tracker with Lowest/Average/Highest price insights.
+- [Walmart Price & Rollback Tracker](https://dropytracker.com/walmart-price-tracker.md): Track Walmart product prices and rollback discounts automatically in Chrome. Free, unlimited watchlist with price history charts and no sign-up needed.
+- [eBay Buy-It-Now Price Drop Tracker](https://dropytracker.com/ebay-price-tracker.md): Monitor eBay Buy-It-Now listings for price reductions and availability changes. Free Chrome extension with custom tags and price history.
+- [Home & Furniture Price Drop Tracker](https://dropytracker.com/ikea-price-tracker.md): Track furniture, decor, and kitchenware prices across home stores worldwide. Free Chrome price tracker with custom room lists and restock alerts.
+- [Automatic Back-in-Stock Alerts Without Giving Stores Your Email](https://dropytracker.com/back-in-stock-alerts.md): Get automatic browser notifications when sold-out products return in stock on any e-commerce site. 100% free, unlimited items, no email spam.

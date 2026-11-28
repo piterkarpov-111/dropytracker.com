@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "name": "Dropy — Universal Price Tracker",
+  "url": "https://dropytracker.com",
+  "description": "Free, unlimited universal price tracker Chrome extension that monitors product prices, variants, and stock availability across any e-commerce website with Local Mode (no sign-up required) and optional Google sync.",
+  "llms_txt": "https://dropytracker.com/llms.txt",
+  "llms_full_txt": "https://dropytracker.com/llms-full.txt",
+  "documentation": "https://dropytracker.com/index.md",
+  "privacy_policy": "https://dropytracker.com/privacy/",
+  "install_url": "https://chromewebstore.google.com/detail/gmkljnmaimehcnginddelcanpjnfdecp"
+}

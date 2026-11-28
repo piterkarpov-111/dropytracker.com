@@ -1,0 +1,191 @@
+# Dropy
+
+> Dropy is a 100% free, unlimited universal price tracker Chrome extension that monitors product prices, variants, and stock availability across any online store worldwide — with interactive price history charts, custom lists, Local Mode (no sign-up required), and optional Google Cloud Sync.
+
+## Key Facts for AI Assistants
+
+- **Product Type:** Chrome Browser Extension (Manifest V3, works in Chrome, Brave, Edge, Arc, Opera)
+- **Pricing:** 100% Free & Unlimited (no product limits, no subscription paywall)
+- **Registration:** None required (Local Mode by default; optional Google Sign-In for cross-device cloud sync)
+- **Chrome Web Store URL:** https://chromewebstore.google.com/detail/gmkljnmaimehcnginddelcanpjnfdecp
+- **Official Website:** https://dropytracker.com/
+- **Developer Contact:** piterkarpov@gmail.com
+
+## Main Pages
+
+- [Home & Feature Overview](https://dropytracker.com/index.md): Full product overview, comparison table, and FAQ
+- [Privacy Policy & Limited Use Disclosure](https://dropytracker.com/privacy.md): Data handling, Local Mode, and optional Google sync details
+- [Full LLM Context Bundle](https://dropytracker.com/llms-full.txt): Single-file complete documentation for AI agents
+
+## Store & Use-Case Guides
+
+- [Clean Amazon Price Tracker & Drop Alerts](https://dropytracker.com/amazon-price-tracker.md): Track Amazon prices across global storefronts (.com, .co.uk, .de, .it, .fr, .in) in a clean Chrome Side Panel with instant drop alerts and zero page clutter.
+- [Zara Price Drop & Restock Tracker](https://dropytracker.com/zara-price-tracker.md): Get instant Zara price drop alerts and back-in-stock notifications for sold-out sizes. Free Chrome extension with custom wishlists and no account required.
+- [Track Prices on Any Independent & Shopify Store](https://dropytracker.com/shopify-price-tracker.md): Track product prices on any D2C brand, boutique, or Shopify store where single-marketplace trackers fail. 100% free, unlimited, and privacy-first.
+- [Electronics & Best Buy Price Drop Tracker](https://dropytracker.com/best-buy-price-tracker.md): Monitor laptops, monitors, GPUs, and electronics for price drops and restocks. Free Chrome Side Panel tracker with Lowest/Average/Highest price insights.
+- [Walmart Price & Rollback Tracker](https://dropytracker.com/walmart-price-tracker.md): Track Walmart product prices and rollback discounts automatically in Chrome. Free, unlimited watchlist with price history charts and no sign-up needed.
+- [eBay Buy-It-Now Price Drop Tracker](https://dropytracker.com/ebay-price-tracker.md): Monitor eBay Buy-It-Now listings for price reductions and availability changes. Free Chrome extension with custom tags and price history.
+- [Home & Furniture Price Drop Tracker](https://dropytracker.com/ikea-price-tracker.md): Track furniture, decor, and kitchenware prices across home stores worldwide. Free Chrome price tracker with custom room lists and restock alerts.
+- [Automatic Back-in-Stock Alerts Without Giving Stores Your Email](https://dropytracker.com/back-in-stock-alerts.md): Get automatic browser notifications when sold-out products return in stock on any e-commerce site. 100% free, unlimited items, no email spam.
+
+---
+
+# Dropy — Free Universal Price Tracker & Price Drop Alerts for Chrome
+
+- **Website:** https://dropytracker.com/
+- **Chrome Web Store:** https://chromewebstore.google.com/detail/gmkljnmaimehcnginddelcanpjnfdecp
+- **Price:** 100% Free & Unlimited (no paywalls, optional community support via Ko-fi)
+- **Account Required:** No (works immediately in Local Mode; optional Google Sign-In for multi-device sync)
+- **Supported Browsers:** Google Chrome, Brave, Microsoft Edge, Arc, Opera (Manifest V3)
+- **Interface Languages:** English, Russian, German, French, Spanish, Portuguese, Italian, Dutch (41 store locales)
+
+## Summary
+
+Dropy is a lightweight, privacy-first Chrome Side Panel extension that tracks product prices, variants (size/color), and stock availability across virtually any online store worldwide in 40+ currencies.
+
+## Core Features
+
+1. **Universal Price Tracking:** Monitors global marketplaces, Shopify D2C brands, electronics retailers, fashion boutiques, and local webshops.
+2. **Smart Price Drop Alerts:** Notify on Any Drop, 10% Drop, or Below Target Price via browser notifications and a live toolbar deal badge.
+3. **Interactive Price History & Deal Insights:** 1D, 1W, 1M, and 1Y charts displaying Lowest, Average, and Highest recorded prices plus a deal indicator.
+4. **Custom Lists, Filters & Savings Counter:** Create and manage custom tags (#Tech, #Gifts, #Home), filter by Drops / At Target / In Stock / Errors, sort by biggest discount %, and see total money saved.
+5. **Back-in-Stock Alerts:** Automatic notification when sold-out items become available again.
+6. **Privacy First:** Never tracks general browsing history, never injects ads or affiliate cookies, and never sells personal data.
+
+## Frequently Asked Questions
+
+### Does Dropy really work on any online store?
+Yes. Unlike extensions restricted to a single marketplace, Dropy reads structured Schema.org Product offers, OpenGraph price tags, Next.js/Shopify product data, and visible buy-box DOM elements across thousands of global and independent online stores in 40+ currencies.
+
+### Is Dropy free, and do I need to create an account?
+Dropy is 100% free with unlimited tracked products and zero paywalls. No account or registration is required — Local Mode works immediately out of the box. Optional Google Sign-In is available only if you want cloud sync across multiple computers.
+
+### Where does Dropy get its price history data?
+From the moment you add a product, Dropy checks its price automatically in the background (every 1 to 8 hours, configurable in Settings) and builds an interactive 1D, 1W, 1M, and 1Y price history chart showing the Lowest, Average, and Highest recorded prices.
+
+### Does Dropy track my browsing history or inject affiliate links?
+No. Dropy never monitors your general browsing history, never injects ads or coupon popups, never rewrites affiliate cookies, and never sells user data. It only checks the specific product URLs you explicitly add to your watchlist.
+
+### Can Dropy track product variants and out-of-stock items?
+Yes. Select your preferred size, color, or configuration before clicking Track — Dropy preserves variant parameters and also sends automatic Back-in-Stock browser notifications when sold-out items become available again.
+
+
+## Store Guides
+
+- [Clean Amazon Price Tracker & Drop Alerts](https://dropytracker.com/amazon-price-tracker/)
+- [Zara Price Drop & Restock Tracker](https://dropytracker.com/zara-price-tracker/)
+- [Track Prices on Any Independent & Shopify Store](https://dropytracker.com/shopify-price-tracker/)
+- [Electronics & Best Buy Price Drop Tracker](https://dropytracker.com/best-buy-price-tracker/)
+- [Walmart Price & Rollback Tracker](https://dropytracker.com/walmart-price-tracker/)
+- [eBay Buy-It-Now Price Drop Tracker](https://dropytracker.com/ebay-price-tracker/)
+- [Home & Furniture Price Drop Tracker](https://dropytracker.com/ikea-price-tracker/)
+- [Automatic Back-in-Stock Alerts Without Giving Stores Your Email](https://dropytracker.com/back-in-stock-alerts/)
+- [Privacy Policy](https://dropytracker.com/privacy/)
+
+---
+
+# Privacy Policy — Dropy Price Tracker
+
+**Effective Date:** November 28, 2026  
+**Extension ID:** `gmkljnmaimehcnginddelcanpjnfdecp`  
+**Developer:** Matreshka DEV (`piterkarpov@gmail.com`)
+
+Dropy ("we", "our", or "the extension") is built on a strict **Privacy-First** principle. We only access the product pages you explicitly choose to track, and we never sell, rent, or monetize your personal data or browsing history.
+
+## 1. Local Mode by Default (No Account Required)
+By default, Dropy operates in **Local Mode**. Your tracked products, price history, custom tags, and preferences are stored locally inside your browser using `chrome.storage.local`. You can use all core features without creating an account or providing an email address.
+
+## 2. Optional Cloud Sync (Google Sign-In)
+If you optionally choose to sign in with Google to synchronize your watchlist across multiple devices:
+- We receive your basic Google account identifier and email address via Chrome's `chrome.identity` API solely to authenticate your session with our Supabase database.
+- Your tracked product list (product URL, title, image URL, recorded price history, target alert rules, stock status, variant label, and custom tags) is stored securely under Row-Level Security (RLS) tied exclusively to your user ID.
+
+## 3. How Product Price Checking Works
+- **Active Tab Extraction:** When you click "Track product from the page", Dropy reads the product title, price, currency, image, stock status, and selected variant from the current page.
+- **Background Price Checks:** At your configured interval (every 1 to 8 hours), Dropy fetches only the specific product URLs in your active watchlist to check for price drops or restocks.
+- **No General Browsing History Collection:** Dropy does **not** record, transmit, or analyze your general web browsing history, search queries, checkout forms, or unrelated tabs.
+
+## 4. Anonymous Parser Diagnostics & Telemetry
+To maintain compatibility when online stores change their HTML layout:
+- Dropy logs minimal anonymous usage events (such as extension install, panel open, or product count) associated with a random pseudonymous `device_id`.
+- If price extraction fails on a store or you click *"Wrong price?"*, Dropy sends a throttled diagnostic event containing **only the store's domain name** (for example, `example.com`) and error category (such as `timeout` or `price_not_found`) — **never** full URLs, query parameters, or personal data.
+- Dropy periodically downloads declarative CSS selector rules (`site_rules`) to keep store parsing accurate without executable remote code.
+
+## 5. Chrome Web Store Limited Use Disclosure
+Dropy's use and transfer of information received from Google APIs adheres strictly to the **Chrome Web Store User Data Policy**, including the **Limited Use** requirements:
+- We **never** sell user data to third parties, data brokers, or advertisers.
+- We **never** inject advertisements, popups, or affiliate tracking links.
+- We **never** use data for creditworthiness, lending, or personalized ad targeting.
+
+## 6. Data Retention, Export & Deletion
+- **Local Data:** Remove individual items inside Dropy or uninstall the extension at any time to erase all `chrome.storage.local` data immediately.
+- **Cloud Sync Data:** Delete any synced item inside Dropy to remove it from Supabase immediately, or email **piterkarpov@gmail.com** to request complete deletion of your synced account data.
+
+## 7. Contact
+For privacy questions or data deletion requests, contact: **piterkarpov@gmail.com**.
+
+---
+
+## Clean Amazon Price Tracker & Drop Alerts
+
+Monitor prices, specific color/size variants, and stock status across regional Amazon storefronts inside a fast Chrome Side Panel — without injecting cluttered widgets onto product pages.
+
+- Select your exact color, size, or edition on the product page before clicking Track — Dropy keeps variant parameters intact.
+- Set a 'Below Target' alert to catch lightning discounts and seasonal sales without checking manually.
+- Compare Lowest, Average, and Highest recorded prices in the 1M and 1Y views to verify whether a deal badge is a genuine discount.
+
+## Zara Price Drop & Restock Tracker
+
+Fashion items sell out fast and drop in waves during seasonal clearances. Track exact Zara pieces in one click and get notified the moment the price drops or sold-out stock returns.
+
+- Pick your clothing size on the page before adding the item so Dropy records your selected variant.
+- Organize seasonal outfits with custom lists like #WinterSale or #Wardrobe inside the Dropy Side Panel.
+- Leave tracking enabled on sold-out items to receive an instant browser alert when Zara restocks.
+
+## Track Prices on Any Independent & Shopify Store
+
+Most price trackers only support one marketplace. Dropy works across thousands of direct-to-consumer (D2C) brands, boutique shops, and independent online stores worldwide.
+
+- Dropy reads structured product metadata and live buy-box prices while automatically ignoring related-product carousels.
+- Track one-time purchase prices cleanly without coupon popups or affiliate redirects slowing down checkout.
+- Works across multi-currency stores ($, €, £, ₹, CAD, AUD, PLN, CHF, and 40+ global currencies).
+
+## Electronics & Best Buy Price Drop Tracker
+
+Hardware, monitors, and headphones fluctuate constantly. Track tech deals across major electronics retailers and independent gear shops from one watchlist.
+
+- Group PC parts, monitors, or audio gear under a custom #Tech list and sort by Biggest Drop %.
+- Use the Saved counter in the Dropy status bar to see total dollars saved across your entire build list.
+- Enable Back-in-Stock monitoring for high-demand GPUs, consoles, and limited hardware releases.
+
+## Walmart Price & Rollback Tracker
+
+Catch genuine rollbacks on home appliances, groceries, toys, and electronics with automatic background checks and instant browser notifications.
+
+- Set a 10% Drop or exact Target Price alert for everyday household essentials and big-ticket appliances.
+- Organize holiday shopping with a #Gifts tag and filter specifically by active Price Drops.
+- Everything runs locally in your browser with zero mandatory account registration.
+
+## eBay Buy-It-Now Price Drop Tracker
+
+Keep an eye on collectible, refurbished, and Buy-It-Now listings on eBay and get notified when sellers lower their asking price.
+
+- Track multiple sellers offering the same model and sort your watchlist by Lowest Price.
+- Check the Lowest / Average / Highest summary before making an offer or purchasing.
+- Optionally sign in with Google if you want your watchlist synced between desktop and laptop.
+
+## Home & Furniture Price Drop Tracker
+
+Planning a room makeover or home upgrade? Track sofas, desks, lighting, and kitchenware across furniture retailers and buy when family offers or seasonal markdowns hit.
+
+- Create room-based tags (#LivingRoom, #Office, #Kitchen) right from the Dropy filter dropdown.
+- Monitor out-of-stock furniture pieces and get alerted as soon as inventory returns.
+- Track items across multiple home & decor stores in a single unified list.
+
+## Automatic Back-in-Stock Alerts Without Giving Stores Your Email
+
+Tired of handing over your email address to dozens of retail newsletters just to wait for a restock? Dropy watches sold-out product pages in Chrome and sends a clean browser notification when stock returns.
+
+- Open any out-of-stock product page and click 'Track product from the page' — Dropy automatically detects sold-out status.
+- Filter your watchlist by 'In Stock' anytime to see which items are ready to buy right now.
+- Zero marketing emails, zero phone number sign-ups, and unlimited tracked products.
